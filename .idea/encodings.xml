@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/apps/admin-app/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/apps/admin-app/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/apps/locker-machine/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/apps/locker-machine/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/apps/vending-machine/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/apps/vending-machine/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/libs/core/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/libs/core/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/libs/data/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/libs/data/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/libs/hardware/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/libs/hardware/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/libs/reporting/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/libs/reporting/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/main/resources" charset="UTF-8" />
+  </component>
+</project>

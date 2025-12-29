@@ -1,0 +1,6 @@
+com\nfsystems\core\model\InventoryItem.class
+com\nfsystems\core\model\User.class
+com\nfsystems\core\model\Product.class
+com\nfsystems\core\model\Transaction.class
+com\nfsystems\core\ports\BarcodeScannerPort.class
+com\nfsystems\core\ports\VendingActuatorPort.class
